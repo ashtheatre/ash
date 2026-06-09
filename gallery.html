@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Ashraful Islam Sayan</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .gallery-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:0.75rem; }
+    .gi {
+      overflow:hidden; cursor:pointer; background:var(--cream);
+      border:1px dashed var(--rule); aspect-ratio:1;
+      display:flex; align-items:center; justify-content:center;
+      color:var(--ink-light); font-size:0.6rem; letter-spacing:0.18em; text-transform:uppercase;
+      transition:transform 0.3s;
+    }
+    .gi:hover { transform:scale(0.98); }
+    .gi img { width:100%; height:100%; object-fit:cover; transition:transform 0.5s; filter:grayscale(10%); }
+    .gi:hover img { transform:scale(1.05); filter:grayscale(0%); }
+    .gi.tall { grid-row:span 2; aspect-ratio:auto; }
+    .gi.tall { min-height:200px; }
+    @media(max-width:640px){ .gallery-grid{grid-template-columns:repeat(2,1fr);} .gi.tall{grid-row:span 1;aspect-ratio:1;} }
+  </style>
+</head>
+<body>
+<nav class="site-nav">
+  <a class="nav-logo" href="index.html">Ashraful Islam <span>Sayan</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+    <li><a href="theatre-works.html">Theatre Works</a></li><li><a href="research.html">Research</a></li>
+    <li><a href="gallery.html" class="active">Gallery</a></li><li><a href="media.html">Media</a></li>
+    <li><a href="writings.html">Writings</a></li><li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="nav-toggle"><span></span><span></span><span></span></button>
+</nav>
+<div class="nav-mobile">
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="theatre-works.html">Theatre Works</a>
+  <a href="research.html">Research</a><a href="gallery.html">Gallery</a><a href="media.html">Media</a>
+  <a href="writings.html">Writings</a><a href="contact.html">Contact</a>
+</div>
+
+<header class="page-hero">
+  <div class="container">
+    <span class="label">Visual Documentation</span>
+    <h1 style="font-family:var(--font-display);font-weight:300;font-size:clamp(2.5rem,6vw,5rem);line-height:1.05">Gallery</h1>
+    <p style="font-size:1rem;color:var(--ink-mid);max-width:500px;margin-top:1rem;line-height:1.8">Production documentation, performance photography, and artistic works.</p>
+    <div style="display:flex;gap:1rem;margin-top:1.75rem;flex-wrap:wrap">
+      <a href="#productions" class="btn btn-filled">Productions</a>
+      <a href="#portraits" class="btn">Portraits</a>
+      <a href="#design" class="btn">Design</a>
+    </div>
+  </div>
+</header>
+
+<section class="section" id="productions">
+  <div class="container">
+    <div class="section-header fade-up"><span class="label">Production Photography</span></div>
+    <div class="gallery-grid">
+      <!-- Replace each .gi with your images: <div class="gi"><img src="images/..." alt="..."></div> -->
+      <div class="gi fade-up">Production Photo</div>
+      <div class="gi tall fade-up d1">Production Photo</div>
+      <div class="gi fade-up d2">Production Photo</div>
+      <div class="gi fade-up">Production Photo</div>
+      <div class="gi fade-up d1">Production Photo</div>
+      <div class="gi fade-up d2">Production Photo</div>
+      <div class="gi tall fade-up">Production Photo</div>
+      <div class="gi fade-up d1">Production Photo</div>
+      <div class="gi fade-up d2">Production Photo</div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="portraits">
+  <div class="container">
+    <div class="section-header fade-up"><span class="label">Portraits & Headshots</span></div>
+    <div class="gallery-grid">
+      <div class="gi fade-up">Portrait</div>
+      <div class="gi fade-up d1">Portrait</div>
+      <div class="gi fade-up d2">Portrait</div>
+    </div>
+    <p style="margin-top:1.5rem;font-size:0.8rem;color:var(--ink-light);font-style:italic">* Upload your production and portrait photographs to populate this gallery.</p>
+  </div>
+</section>
+
+<section class="section" id="design">
+  <div class="container">
+    <div class="section-header fade-up"><span class="label">Stage & Lighting Design</span></div>
+    <div class="gallery-grid">
+      <div class="gi fade-up">Design Documentation</div>
+      <div class="gi tall fade-up d1">Design Documentation</div>
+      <div class="gi fade-up d2">Design Documentation</div>
+      <div class="gi fade-up">Design Documentation</div>
+      <div class="gi fade-up d1">Design Documentation</div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand"><span class="footer-brand-name">Ashraful Islam <span>Sayan</span></span><p>Theatre Director · Scholar · Designer · Educator<br>Dhaka, Bangladesh</p></div>
+      <div class="footer-col"><h4>Navigation</h4><a href="about.html">About</a><a href="theatre-works.html">Theatre Works</a><a href="research.html">Research</a><a href="gallery.html">Gallery</a></div>
+      <div class="footer-col"><h4>More</h4><a href="media.html">Media</a><a href="writings.html">Writings</a><a href="contact.html">Contact</a><a href="contact.html#cv">Download CV</a></div>
+    </div>
+    <div class="footer-bottom"><span>© <span class="js-year"></span> Ashraful Islam Sayan</span><span>Dhaka, Bangladesh</span></div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

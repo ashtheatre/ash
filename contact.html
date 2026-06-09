@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Ashraful Islam Sayan</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<nav class="site-nav">
+  <a class="nav-logo" href="index.html">Ashraful Islam <span>Sayan</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+    <li><a href="theatre-works.html">Theatre Works</a></li><li><a href="research.html">Research</a></li>
+    <li><a href="gallery.html">Gallery</a></li><li><a href="media.html">Media</a></li>
+    <li><a href="writings.html">Writings</a></li><li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+  <button class="nav-toggle"><span></span><span></span><span></span></button>
+</nav>
+<div class="nav-mobile">
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="theatre-works.html">Theatre Works</a>
+  <a href="research.html">Research</a><a href="gallery.html">Gallery</a><a href="media.html">Media</a>
+  <a href="writings.html">Writings</a><a href="contact.html">Contact</a>
+</div>
+
+<header class="page-hero">
+  <div class="container">
+    <span class="label">Get in Touch</span>
+    <h1 style="font-family:var(--font-display);font-weight:300;font-size:clamp(2.5rem,6vw,5rem);line-height:1.05">Contact</h1>
+    <p style="font-size:1rem;color:var(--ink-mid);max-width:500px;margin-top:1rem;line-height:1.8">Open to collaborations, directing commissions, workshops, residencies, and academic discussions.</p>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1.2fr;gap:4rem;align-items:start">
+
+      <!-- Contact Info -->
+      <div class="fade-up">
+        <span class="label" style="display:block;margin-bottom:1.5rem">Contact Information</span>
+
+        <div style="border-bottom:1px solid var(--rule);padding:1.25rem 0">
+          <div style="font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--ink-light);margin-bottom:0.35rem">Email</div>
+          <div style="font-family:var(--font-display);font-size:1.05rem">
+            <a href="mailto:your.email@gmail.com" style="color:var(--gold)">your.email@gmail.com</a>
+          </div>
+        </div>
+
+        <div style="border-bottom:1px solid var(--rule);padding:1.25rem 0">
+          <div style="font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--ink-light);margin-bottom:0.35rem">Location</div>
+          <div style="font-family:var(--font-display);font-size:1.05rem">Dhaka, Bangladesh</div>
+        </div>
+
+        <div style="border-bottom:1px solid var(--rule);padding:1.25rem 0">
+          <div style="font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--ink-light);margin-bottom:0.35rem">Current Position</div>
+          <div style="font-family:var(--font-display);font-size:1rem;line-height:1.4">Assistant Teacher (Drama)<br>Narayanganj Ideal School</div>
+        </div>
+
+        <div style="padding:1.25rem 0">
+          <div style="font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--ink-light);margin-bottom:0.75rem">Social</div>
+          <div style="display:flex;gap:1rem;flex-wrap:wrap">
+            <!-- Replace # with your actual links -->
+            <a href="#" class="btn" style="font-size:0.6rem;padding:0.5rem 1rem">Facebook</a>
+            <a href="#" class="btn" style="font-size:0.6rem;padding:0.5rem 1rem">Instagram</a>
+            <a href="#" class="btn" style="font-size:0.6rem;padding:0.5rem 1rem">LinkedIn</a>
+          </div>
+        </div>
+
+        <!-- CV Download -->
+        <div id="cv" style="margin-top:2rem;padding:2rem;background:var(--cream);border-left:2px solid var(--gold)">
+          <span class="label" style="display:block;margin-bottom:0.75rem">Curriculum Vitae</span>
+          <p style="font-size:0.85rem;color:var(--ink-mid);margin-bottom:1.25rem;line-height:1.7">Download the full academic CV including all publications, productions, and teaching experience.</p>
+          <!-- Replace # with actual CV PDF link -->
+          <a href="#" class="btn btn-gold">Download CV (PDF) →</a>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="fade-up d1">
+        <span class="label" style="display:block;margin-bottom:1.5rem">Send a Message</span>
+        <!-- Using Formspree — replace YOUR_FORM_ID with your actual Formspree form ID -->
+        <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <div class="fg">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required placeholder="Your name">
+          </div>
+          <div class="fg">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required placeholder="your@email.com">
+          </div>
+          <div class="fg">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Collaboration / Workshop / General Enquiry">
+          </div>
+          <div class="fg">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required placeholder="Tell me about your project or enquiry..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-filled" style="align-self:flex-start">Send Message →</button>
+        </form>
+        <p style="margin-top:1.25rem;font-size:0.75rem;color:var(--ink-light)">
+          * To activate this form, create a free account at <a href="https://formspree.io" style="color:var(--gold)">formspree.io</a> and replace YOUR_FORM_ID with your form endpoint.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand"><span class="footer-brand-name">Ashraful Islam <span>Sayan</span></span><p>Theatre Director · Scholar · Designer · Educator<br>Dhaka, Bangladesh</p></div>
+      <div class="footer-col"><h4>Navigation</h4><a href="about.html">About</a><a href="theatre-works.html">Theatre Works</a><a href="research.html">Research</a><a href="gallery.html">Gallery</a></div>
+      <div class="footer-col"><h4>More</h4><a href="media.html">Media</a><a href="writings.html">Writings</a><a href="contact.html">Contact</a></div>
+    </div>
+    <div class="footer-bottom"><span>© <span class="js-year"></span> Ashraful Islam Sayan</span><span>Dhaka, Bangladesh</span></div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
